@@ -1,0 +1,38 @@
+{
+  "id": "E-mwxofndf1262",
+  "applicationId": "A1",
+  "messageId": "N-100",
+  "type": "INTERVIEW",
+  "title": "Agent 开发工程师 · 面试",
+  "startUtc": "2026-11-27T07:00:00.000Z",
+  "timezone": "Asia/Hong_Kong",
+  "rawTimeText": "2026-11-27 15:00",
+  "rawText": "面试改期至 2026-11-27 15:00 HKT 通知编号 N-100 Message-ID: <m-101@example.invalid>（虚构）",
+  "status": "CONFIRMED",
+  "history": [
+    {
+      "at": "2026-11-26T14:57:49.587Z",
+      "action": "CREATED",
+      "detail": "用户确认通知草稿后创建"
+    },
+    {
+      "at": "2026-11-26T14:57:49.587Z",
+      "action": "RESCHEDULED",
+      "detail": "2026-11-26 15:00 → 2026-11-27 15:00"
+    }
+  ],
+  "sourceMessages": [
+    {
+      "messageId": "N-100",
+      "messageUid": "m-100@example.invalid",
+      "rawText": "面试 2026-11-26 15:00 HKT 通知编号 N-100 Message-ID: <m-100@example.invalid>（虚构）",
+      "receivedAt": "2026-11-26T14:57:49.587Z"
+    },
+    {
+      "messageId": "N-100",
+      "messageUid": "m-101@example.invalid",
+      "rawText": "面试改期至 2026-11-27 15:00 HKT 通知编号 N-100 Message-ID: <m-101@example.invalid>（虚构）",
+      "receivedAt": "2026-11-26T14:57:49.587Z"
+    }
+  ]
+}

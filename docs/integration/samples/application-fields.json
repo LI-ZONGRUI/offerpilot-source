@@ -1,0 +1,177 @@
+{
+  "schema": "offerpilot.application-fields/v0.2",
+  "exportedAt": "2026-11-26T14:57:49.586Z",
+  "person": {
+    "name": "林晓（虚构）",
+    "school": "某大学（虚构）",
+    "degree": "统计学本科",
+    "expectedGraduation": "2027-06",
+    "jobIntention": "数据分析 / Agent 开发",
+    "email": "demo@example.invalid",
+    "phone": "",
+    "contactAuthorized": true,
+    "source": "演示种子（虚构）",
+    "confirmationStatus": "CONFIRMED",
+    "isDemo": true
+  },
+  "fields": [
+    {
+      "factId": "F1",
+      "revision": 1,
+      "type": "INTERNSHIP",
+      "typeLabel": "实习",
+      "title": "数据分析实习",
+      "org": "某科技公司（虚构）",
+      "dateRange": "2025.07–2025.09",
+      "value": "负责周报与漏斗分析，搭建转化看板。",
+      "evidenceRef": "演示种子（虚构）",
+      "confirmationStatus": "CONFIRMED",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "isDemo": true
+    },
+    {
+      "factId": "F2",
+      "revision": 1,
+      "type": "PROJECT",
+      "typeLabel": "项目",
+      "title": "校园二手交易小程序",
+      "org": "课程项目",
+      "dateRange": "2025.03–2025.06",
+      "value": "个人负责后端与数据清洗。",
+      "evidenceRef": "演示种子（虚构）",
+      "confirmationStatus": "CONFIRMED",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "isDemo": true
+    },
+    {
+      "factId": "F3",
+      "revision": 1,
+      "type": "INTERNSHIP",
+      "typeLabel": "实习",
+      "title": "商业分析实习",
+      "org": "某咨询公司（虚构）",
+      "dateRange": "2026.01–2026.03",
+      "value": "做市场测算与竞品分析。",
+      "evidenceRef": "演示种子（虚构）",
+      "confirmationStatus": "CONFIRMED",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "isDemo": true
+    },
+    {
+      "factId": "F4",
+      "revision": 1,
+      "type": "PROJECT",
+      "typeLabel": "项目",
+      "title": "Agent 求职助手",
+      "org": "个人项目",
+      "dateRange": "2026.05–至今",
+      "value": "做简历解析原型与字段映射实验。",
+      "evidenceRef": "演示种子（虚构）",
+      "confirmationStatus": "CONFIRMED",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "isDemo": true
+    },
+    {
+      "factId": "F5",
+      "revision": 1,
+      "type": "ACADEMIC",
+      "typeLabel": "教育",
+      "title": "统计学本科",
+      "org": "某大学（虚构）",
+      "dateRange": "2023–2027",
+      "value": "主修统计、回归分析、数据库。",
+      "evidenceRef": "演示种子（虚构）",
+      "confirmationStatus": "CONFIRMED",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "isDemo": true
+    }
+  ],
+  "fieldStates": [
+    {
+      "category": "教育经历",
+      "types": [
+        "ACADEMIC"
+      ],
+      "availability": "AVAILABLE"
+    },
+    {
+      "category": "实习经历",
+      "types": [
+        "INTERNSHIP"
+      ],
+      "availability": "AVAILABLE"
+    },
+    {
+      "category": "工作经历",
+      "types": [
+        "EMPLOYMENT"
+      ],
+      "availability": "NOT_PROVIDED"
+    },
+    {
+      "category": "项目经历",
+      "types": [
+        "PROJECT"
+      ],
+      "availability": "AVAILABLE"
+    },
+    {
+      "category": "科研经历",
+      "types": [
+        "RESEARCH"
+      ],
+      "availability": "NOT_PROVIDED"
+    },
+    {
+      "category": "竞赛获奖",
+      "types": [
+        "COMPETITION"
+      ],
+      "availability": "NOT_PROVIDED"
+    },
+    {
+      "category": "技能证书",
+      "types": [
+        "SKILL"
+      ],
+      "availability": "NOT_PROVIDED"
+    },
+    {
+      "category": "其他",
+      "types": [
+        "OTHER"
+      ],
+      "availability": "NOT_PROVIDED"
+    }
+  ],
+  "noneDeclarations": [],
+  "resumeVersions": [
+    {
+      "id": "V0",
+      "name": "主简历（母版）",
+      "jobId": null,
+      "lang": "zh",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "hasReviewedContent": false,
+      "isDemo": true
+    },
+    {
+      "id": "V1",
+      "name": "Agent 开发岗定制版",
+      "jobId": "J1",
+      "lang": "zh",
+      "confirmedAt": "2026-11-21T00:00:00Z",
+      "hasReviewedContent": false,
+      "isDemo": true
+    }
+  ],
+  "containsDemoData": true,
+  "constraints": [
+    "类型不因目标字段改变；PROJECT 不得填入仅接受 INTERNSHIP/EMPLOYMENT 的区块",
+    "未确认事实不在本导出中；PENDING/REJECTED 一律排除",
+    "联系方式仅在 contactAuthorized=true 时导出",
+    "附件必须使用对应岗位已确认 ResumeVersion（见 resumeVersions）",
+    "fieldStates.availability: AVAILABLE=可用 / NOT_PROVIDED=用户尚未提供 / NONE_DECLARED=用户明确没有 / FIELD_ABSENT=表单无此字段",
+    "07C：excludeDemo=true 时不含演示事实/版本与演示个人信息；containsDemoData 仅表示源数据中存在演示项"
+  ]
+}

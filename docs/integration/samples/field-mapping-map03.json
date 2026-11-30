@@ -1,0 +1,71 @@
+{
+  "mappings": [
+    {
+      "sourceFactId": "F1",
+      "sourceFactRevision": 1,
+      "sourceFactType": "INTERNSHIP",
+      "targetSectionId": "intern",
+      "decision": "AUTO",
+      "reason": "类型一致：实习 → 实习经历"
+    },
+    {
+      "sourceFactId": "F3",
+      "sourceFactRevision": 1,
+      "sourceFactType": "INTERNSHIP",
+      "targetSectionId": "intern",
+      "decision": "AUTO",
+      "reason": "类型一致：实习 → 实习经历"
+    },
+    {
+      "sourceFactId": "F2",
+      "sourceFactRevision": 1,
+      "sourceFactType": "PROJECT",
+      "targetSectionId": null,
+      "decision": "BLOCKED",
+      "reason": "表单没有接受「项目」的区块，不填入任何不兼容区块"
+    },
+    {
+      "sourceFactId": "F4",
+      "sourceFactRevision": 1,
+      "sourceFactType": "PROJECT",
+      "targetSectionId": null,
+      "decision": "BLOCKED",
+      "reason": "表单没有接受「项目」的区块，不填入任何不兼容区块"
+    },
+    {
+      "sourceFactId": "F5",
+      "sourceFactRevision": 1,
+      "sourceFactType": "ACADEMIC",
+      "targetSectionId": null,
+      "decision": "BLOCKED",
+      "reason": "表单没有接受「教育」的区块，不填入任何不兼容区块"
+    }
+  ],
+  "issues": [
+    {
+      "kind": "NO_COMPATIBLE_SECTION",
+      "factIds": [
+        "F2",
+        "F4"
+      ],
+      "message": "没有项目经历可填入的区块（校园二手交易小程序、Agent 求职助手）。绝不把项目冒充其他类型。",
+      "options": [
+        "跳过",
+        "放简历附件",
+        "联系招聘方"
+      ]
+    },
+    {
+      "kind": "NO_COMPATIBLE_SECTION",
+      "factIds": [
+        "F5"
+      ],
+      "message": "没有教育经历可填入的区块（统计学本科）。绝不把教育冒充其他类型。",
+      "options": [
+        "跳过",
+        "放简历附件",
+        "联系招聘方"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["server", "src/core/aiTypes.ts", "src/core/aiGuardrails.ts", "src/core/types.ts", "src/core/notice.ts", "src/core/store.ts", "src/core/seed.ts", "src/core/jobSource.ts"]
+}

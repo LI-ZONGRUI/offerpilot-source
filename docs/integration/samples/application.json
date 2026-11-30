@@ -1,0 +1,26 @@
+{
+  "id": "A1",
+  "jobId": "J1",
+  "resumeVersionId": "V1",
+  "submissionState": "SELF_REPORTED",
+  "progressStage": "INTERVIEW",
+  "stageSource": "EVENT",
+  "submittedAt": "2026-11-18",
+  "history": [
+    {
+      "at": "2026-11-18T00:00:00Z",
+      "from": "TO_APPLY",
+      "to": "APPLIED",
+      "source": "MANUAL",
+      "note": "演示：自报已投"
+    },
+    {
+      "at": "2026-11-21T00:00:00Z",
+      "from": "APPLIED",
+      "to": "INTERVIEW",
+      "source": "EVENT",
+      "note": "演示：确认面试通知"
+    }
+  ],
+  "isDemo": true
+}
